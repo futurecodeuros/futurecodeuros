@@ -19,3 +19,7 @@ Bar inventory tracker. It has an ASP.NET Core Minimal API backend with EF Core a
 ### Currently learning
 
 Building REST APIs with ASP.NET Core and connecting them to React frontends.
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/uros-kozoderovic-92bbab359/)
