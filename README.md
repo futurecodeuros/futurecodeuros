@@ -1,4 +1,4 @@
-## Hi, I'm Uroš 👋
+## Hi, I'm Uroš 
 
 I work behind a bar and I'm learning C# and .NET by building tools I actually need, like a stock tracker for the bar.
 
