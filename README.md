@@ -16,9 +16,6 @@ Simple inventory tracker. It has an ASP.NET Core Minimal API backend with EF Cor
 - [FarmlandProject](https://github.com/futurecodeuros/FarmlandProject): console game in C# for practising OOP
 - [rock-paper-scissors](https://github.com/futurecodeuros/rock-paper-scissors): my first JavaScript project
 
-### Currently learning
-
-Building REST APIs with ASP.NET Core and connecting them to React frontends.
 
 ### Connect
 
