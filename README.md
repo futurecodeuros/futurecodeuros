@@ -8,7 +8,7 @@ I work behind a bar and I'm learning C# and .NET by building tools I actually ne
 
 Bar inventory tracker. It has an ASP.NET Core Minimal API backend with EF Core and SQLite, and a React + Vite frontend for adding, viewing and removing stock.
 
-![CaffeStock](https://raw.githubusercontent.com/futurecodeuros/CaffeStockAPI/main/screenshots/04-after-add.png)
+![CaffeStock](https://raw.githubusercontent.com/futurecodeuros/CaffeStockAPI/main/screenshots/02-add-form.png))
 
 ### Other projects
 
